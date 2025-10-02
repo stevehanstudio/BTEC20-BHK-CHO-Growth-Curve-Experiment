@@ -93,3 +93,7 @@ The analysis generates growth curves showing:
 - Population doubling times for each time interval
 - Error bars representing measurement variability (BHK cells)
 - Semi-log scaling to visualize exponential growth phases
+
+## Conclusion
+
+For a detailed analysis and conclusions from this experiment, please see the [experiment conclusion document](https://mailccsf-my.sharepoint.com/:w:/g/personal/shan22_mail_ccsf_edu/ESg8jRiJ0xNAiosQJ8YRASwBVQphf4a3WUslW0qWbS0tKQ?e=soPwIH).
